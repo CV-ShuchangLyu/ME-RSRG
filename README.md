@@ -37,7 +37,7 @@ In this work, we propose:
   <img src="Figs/Fig1.png" width="100%">
     <figcaption>
   <strong>(a) Dataset production.</strong> The construction pipeline of ME-GeoG12k follows a 5-step process: dataset collection, instance selection, manual annotation, expert assessment, and CoT generation.
-  <strong>(b) Dataset statics.</strong> ME-RSRG contains 7,162 images and 12,091 image-text instances, split into 10,305 training instances and 1,786 test instances.
+  <strong>(b) Dataset statics.</strong> ME-GeoG12k contains 7,162 images and 12,091 image-text instances, split into 10,305 training instances and 1,786 test instances.
   <strong>(c) Data case.</strong> Representative examples showing large-scale spatial layouts, multi-entity ambiguity, and structured reasoning requirements.
 </figcaption>
 </div>

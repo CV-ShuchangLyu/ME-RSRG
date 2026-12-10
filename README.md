@@ -24,19 +24,19 @@ Welcome to our work **Think and Answer ME**, for multi-entity reasoning groundin
 
 In this work, we propose:
 
-> ✅ **One Dataset:** **ME-RSRG:** A new benchmark dataset for Multi-Entity Reasoning Grounding in Remote Sensing!
+> ✅ **One Task and Dataset:** **ME-RSRG:** Multi-Entity Remote Sensing Reasoning Grounding. **ME-GeoG12k** A new benchmark dataset for ME-RSRG.
 >
-> ✅ **One Framework: EAR:** An Entity-Aware Reasoning framework based on visual-linguistic foundation models.
+> ✅ **One Framework: EARI:** An Entity-Aware Reasoning Injection framework based on MLLMs.
 >
-> ✅ **Two-Stage Optimization:** Combining supervised fine-tuning with entity-aware reward-driven GRPO.
+> ✅ **Two-Stage Optimization:** Combining supervised fine-tuning (SFT) with entity-aware reward-driven GRPO (EAR-GRPO).
 >
 
-### Proposed Dataset: ME-RSRG
+### Proposed Dataset: ME-GeoG12k
 
 <div align="left">
   <img src="Figs/Fig1.png" width="100%">
     <figcaption>
-  <strong>(a) Dataset production.</strong> The construction pipeline of ME-RSRG follows a 5-step process: dataset collection, instance selection, manual annotation, expert assessment, and CoT generation.
+  <strong>(a) Dataset production.</strong> The construction pipeline of ME-GeoG12k follows a 5-step process: dataset collection, instance selection, manual annotation, expert assessment, and CoT generation.
   <strong>(b) Dataset statics.</strong> ME-RSRG contains 7,162 images and 12,091 image-text instances, split into 10,305 training instances and 1,786 test instances.
   <strong>(c) Data case.</strong> Representative examples showing large-scale spatial layouts, multi-entity ambiguity, and structured reasoning requirements.
 </figcaption>
